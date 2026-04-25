@@ -1,0 +1,97 @@
+2026.04.25 12:56:48 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid' for client Antigravity 1.107.0.
+2026.04.25 12:56:48 INFO  Memory monitor started
+2026.04.25 12:56:49 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.25 12:57:09 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\CoreApiApplication.java. Using fallback presentation compiler.
+2026.04.25 12:57:26 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\User.java. Using fallback presentation compiler.
+2026.04.25 12:57:29 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Bot.java. Using fallback presentation compiler.
+2026.04.25 12:57:32 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Post.java. Using fallback presentation compiler.
+2026.04.25 12:57:43 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\UserRepository.java. Using fallback presentation compiler.
+2026.04.25 12:57:45 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\BotRepository.java. Using fallback presentation compiler.
+2026.04.25 12:57:47 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\PostRepository.java. Using fallback presentation compiler.
+2026.04.25 12:57:49 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\CommentRepository.java. Using fallback presentation compiler.
+2026.04.25 12:58:02 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\PostCreateRequest.java. Using fallback presentation compiler.
+2026.04.25 12:58:04 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\CommentCreateRequest.java. Using fallback presentation compiler.
+2026.04.25 12:58:06 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\LikeRequest.java. Using fallback presentation compiler.
+2026.04.25 12:58:16 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\util\RedisKeyConstants.java. Using fallback presentation compiler.
+2026.04.25 12:58:34 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\ViralityService.java. Using fallback presentation compiler.
+2026.04.25 12:58:51 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\NotificationService.java. Using fallback presentation compiler.
+2026.04.25 12:59:10 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\PostService.java. Using fallback presentation compiler.
+2026.04.25 12:59:21 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\controller\PostController.java. Using fallback presentation compiler.
+2026.04.25 13:00:20 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\CoreApiApplication.java. Using fallback presentation compiler.
+2026.04.25 13:12:33 INFO  tracing is disabled for protocol LSP, to enable tracing of incoming and outgoing JSON messages create an empty file at c:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\.metals\lsp.trace.json or C:\Users\harsh\AppData\Local\scalameta\metals\cache\lsp.trace.json
+2026.04.25 13:12:39 INFO  logging to files C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\.metals\metals.log
+2026.04.25 13:12:39 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid' for client Antigravity 1.107.0.
+2026.04.25 13:12:39 INFO  Memory monitor started
+2026.04.25 13:12:57 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\BotRepository.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\CommentRepository.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\ViralityService.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\util\RedisKeyConstants.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\PostRepository.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\PostService.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\LikeRequest.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\NotificationService.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\controller\PostController.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\User.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Comment.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Post.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\PostCreateRequest.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Bot.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\CoreApiApplication.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\CommentCreateRequest.java
+2026.04.25 13:13:03 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\UserRepository.java
+2026.04.25 13:13:05 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/service/ViralityService.java. Output:
+
+2026.04.25 13:13:06 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/dto/PostCreateRequest.java. Output:
+
+2026.04.25 13:13:06 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/CoreApiApplication.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/entity/Bot.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/dto/CommentCreateRequest.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/dto/LikeRequest.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/entity/Post.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/repository/CommentRepository.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/util/RedisKeyConstants.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/repository/PostRepository.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/repository/BotRepository.java. Output:
+
+2026.04.25 13:13:07 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/repository/UserRepository.java. Output:
+
+2026.04.25 13:13:08 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/entity/Comment.java. Output:
+
+2026.04.25 13:13:08 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/entity/User.java. Output:
+
+2026.04.25 13:13:08 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/controller/PostController.java. Output:
+
+2026.04.25 13:13:08 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/service/PostService.java. Output:
+
+2026.04.25 13:13:08 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/service/NotificationService.java. Output:
+
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\CoreApiApplication.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\LikeRequest.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\CommentRepository.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\CommentCreateRequest.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\dto\PostCreateRequest.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\PostRepository.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\BotRepository.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\repository\UserRepository.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Comment.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Bot.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\Post.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\entity\User.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\controller\PostController.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\PostService.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\NotificationService.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\util\RedisKeyConstants.java. Using fallback presentation compiler.
+2026.04.25 13:14:24 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\ViralityService.java. Using fallback presentation compiler.
+2026.04.25 17:16:08 WARN  no build target for: C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\ViralityService.java
+2026.04.25 17:16:08 WARN  Running javac-semanticdb failed for file:///C:/Users/harsh/OneDrive/Desktop/Spring%20Boot%20Grid/src/main/java/com/assignment/coreapi/service/ViralityService.java. Output:
+
+2026.04.25 17:19:07 INFO  no build target found for C:\Users\harsh\OneDrive\Desktop\Spring Boot Grid\src\main\java\com\assignment\coreapi\service\ViralityService.java. Using fallback presentation compiler.
